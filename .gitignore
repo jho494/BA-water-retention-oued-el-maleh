@@ -1,0 +1,7 @@
+work/
+data/qgis/
+data/gis/
+data/climate/
+data/pix4d/
+__pycache__/
+*.pyc
