@@ -83,11 +83,11 @@ Scripts that need arguments state the usage in their header.
 | Script | Purpose | Thesis |
 |---|---|---|
 | `01_dem/01_resample_dtm.py` | Resample the Pix4D terrain model (DTM) to a 1 m grid aligned with the catchment grid; compares bilinear and average resampling | 4.1.2, 4.2.1 |
-| `01_dem/03_detilt_full_dtm.py` | Tilt correction of the full-extent 1 m DTM against Copernicus GLO-30 (with SRTM as check), incl | 4.1.2 |
+| `01_dem/03_detilt_full_dtm.py` | Tilt correction of the full-extent 1 m DTM against Copernicus GLO-30 (with SRTM as check), incl. bootstrap confidence interval of the tilt | 4.1.2 |
 | `01_dem/04_catchment_mask.py` | Delineate the sub-catchment above the outlet on the raw and on the corrected model (83.2 ha instead of 84.2 ha) | 4.1.2, 3.5 |
 | `01_dem/05_detilt_full_dsm.py` | Apply the tilt correction of step 03 to the full-extent surface model (DSM), used for the access track | 4.1.2, Appendix 8.1 |
 | `02_hydrology/01_hydrology.py` | Depression filling (priority flood + epsilon), D8 flow directions, flow accumulation | 4.2.1 |
-| `03_rules/01_selection_rules.py` | Rule-based selection of hillslope and drainage-line measures after Samaj Pragati Sahayog (2006), incl | 4.2.2, 5.1 |
+| `03_rules/01_selection_rules.py` | Rule-based selection of hillslope and drainage-line measures after Samaj Pragati Sahayog (2006), incl. bed slope, bank height, boulder-check spacing and storage-site test | 4.2.2, 5.1 |
 | `03_rules/02_export_layers.py` | Export the drainage-line segments and storage-site candidates as GeoPackages and the slope classes as raster | 5.1 |
 | `04_design/01_design_discharge.py` | Design rainfall (ERA5 + Gumbel, Casablanca IDF), curve numbers, time of concentration, peak discharge (rational method), Manning flow depth and admissible structure height (bank-height check) | 4.2.3, 5.1 |
 | `05_gabions/01_gabion_sites.py` | Gabion site search in the drainage lines (bank height, storage, spacing) | 5.1.3 |
@@ -104,7 +104,7 @@ Scripts that need arguments state the usage in their header.
 | `07_runoff_balance/02_simulation.py` | Daily runoff and storage simulation 1991-2020 (curve number, ERA5) | 5.2 |
 | `07_runoff_balance/03_scenarios.py` | Scenario runs (curve number, antecedent moisture) | 5.2, Table 8 |
 | `07_runoff_balance/04_depth.py` | Water depth and volume curves of the gabion ponds | 5.2 |
-| `07_runoff_balance/05_design_sensitivity.py` | Sensitivity of the design event (ERA5 vs | 5.2, 6.2 |
+| `07_runoff_balance/05_design_sensitivity.py` | Sensitivity of the design event (ERA5 vs. Casablanca IDF) | 5.2, 6.2 |
 | `08_sandbags/01_units_and_channels.py` | Headwater units and channels for the sandbag check dams on the corrected model | Appendix 8.8 |
 | `08_sandbags/02_place_check_dams.py` | Placement of the sandbag check dams (deposit at 2/3 of bed slope, spacing L = 3H/S) and reserve positions after Heede; construction type and spillway check | 4.2.3, Appendix 8.8 |
 | `09_slope_area/01_slope_area.py` | Slope-area analysis of the drainage network | Appendix 8.9 |
