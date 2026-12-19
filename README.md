@@ -99,7 +99,7 @@ Scripts that need arguments state the usage in their header.
 | `05_gabions/07_ponds_water_balance_final.py` | Ponded areas (water depth and sediment thickness rasters) and daily water balance for the final site set (run after 06) | 5.2 |
 | `05_gabions/08_keypoints_dam_test.py` | Keypoints and dam test (storage behind a dam at the keypoints of the valleys) | Appendix 8.7 |
 | `06_export/01_clip_and_export.py` | Clip the corrected DTM to the catchment, write the catchment polygon and copy the final layers under their v11 names (as used in the QGIS project) | 4.1.2, Appendix 8.1 |
-| `06_export/02_network_correction_stats.py` | Statistics of the drainage-line network after the orthophoto check (manual removal of 154 m, see data/manual) | 4.2.2, 5.1, Table 3 |
+| `06_export/02_network_correction_stats.py` | Statistics of the drainage-line network after the orthophoto check (manual removal of 154 m, see data/manual) | 4.2.2, 5.1.2, Table 4 |
 | `07_runoff_balance/01_sites_table.py` | Contributing area and storage of each gabion site for the water balance | 5.2 |
 | `07_runoff_balance/02_simulation.py` | Daily runoff and storage simulation 1991-2020 (curve number, ERA5) | 5.2 |
 | `07_runoff_balance/03_scenarios.py` | Scenario runs (curve number, antecedent moisture) | 5.2, Table 8 |
