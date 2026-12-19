@@ -72,10 +72,11 @@ python 08_sandbags/02_place_check_dams.py work/sand/sandsack_v11.gpkg
 python 09_slope_area/01_slope_area.py           # then 02 (arguments), 03
 python 10_channel_heads/01_channel_heads.py
 python 11_access_track/01_track_catchment.py    # then 02 to 07
+python 06_export/03_thesis_map_layers.py       # layers of Figures 15, 19, A.10 (after 08_sandbags)
 ```
 
 All outputs are written below `work/`.
-`05_gabions/08_keypoints_dam_test.py` takes the argument `new`.
+`05_gabions/08_keypoints_dam_test.py` takes the argument `new`; its keypoints are written as a layer by `06_export/03_thesis_map_layers.py`.
 Scripts that need arguments state the usage in their header.
 
 ## Scripts
@@ -100,6 +101,7 @@ Scripts that need arguments state the usage in their header.
 | `05_gabions/08_keypoints_dam_test.py` | Keypoints and dam test (storage behind a dam at the keypoints of the valleys) | Appendix 8.7 |
 | `06_export/01_clip_and_export.py` | Clip the corrected DTM to the catchment, write the catchment polygon and copy the final layers under their v11 names (as used in the QGIS project) | 4.1.2, Appendix 8.1 |
 | `06_export/02_network_correction_stats.py` | Statistics of the drainage-line network after the orthophoto check (manual removal of 154 m, see data/manual) | 4.2.2, 5.1.2, Table 4 |
+| `06_export/03_thesis_map_layers.py` | Layers for the maps of the thesis: keypoints, guideline-row sections re-evaluated on the corrected model, difference UAV DTM − GLO-30 before and after the tilt correction, surface minus terrain model > 0.5 m; counts the sandbag check dams within the future sediment wedges of the gabions | 4.1.2, 4.2.4, 5.1.2, 5.1.3, 7.2, Figures 15, 19, A.10, Table A.9 |
 | `07_runoff_balance/01_sites_table.py` | Contributing area and storage of each gabion site for the water balance | 5.2 |
 | `07_runoff_balance/02_simulation.py` | Daily runoff and storage simulation 1991-2020 (curve number, ERA5) | 5.2 |
 | `07_runoff_balance/03_scenarios.py` | Scenario runs (curve number, antecedent moisture) | 5.2, Table 8 |
